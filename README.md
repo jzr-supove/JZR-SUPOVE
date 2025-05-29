@@ -5,11 +5,13 @@
   </samp>
 </h2>
 
-I am a Software Engineer from Tashkent, Uzbekistan, with 5+ years of experience building complex web applications.
+I am a Software Engineer from Tashkent, Uzbekistan, with 5+ years of experience building complex web applications that solve real-world problems and scale efficiently.
 
-- 👨‍🎓 Education: INHA University in Tashkent (2019-2023)
-- 👨‍💻 Currently I'm working at [Tahrirchi](https://tahrirchi.uz) startup, developing its backend and Telegram bot
-- 💼 Previously worked at [Exadel](https://exadel.com), built various web-apps in Django
+- 🎓 Education: INHA University in Tashkent (2019–2023)
+- 💼 Currently: Software Engineer at [Asakabank](https://asakabank.uz), contributing to risk assessment systems
+- 🛠️ Previously:
+  - [Tahrirchi](https://tahrirchi.uz) – developed its backend services and a Telegram bot for a growing startup
+  - [Exadel](https://exadel.com) – worked on diverse web applications for global clients
 - 🌱 Currently I'm learning:
 
   ![ELK Stack](https://img.shields.io/badge/ELK_Stack-18bcb1?style=for-the-badge&logo=elasticsearch)
