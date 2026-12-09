@@ -1,0 +1,115 @@
+# Renders the stats cards (dark and light), contribution snake and project badges used by
+# README.md into assets/, refreshes the latest blog posts and the quote of the day, and commits
+# the result. Everything is generated here, so the README does not depend on free third-party
+# widget hosting that tends to disappear.
+#
+# Required secret: METRICS_TOKEN, a classic personal access token. No scopes are needed for
+# public data; private contributions are counted if "Include private contributions on my
+# profile" is enabled in GitHub profile settings.
+
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # daily, 07:17 Tashkent time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+env:
+  USERNAME: jzr-supove
+  CARD_THEME: bg_color=0D1117&border_color=7F3FBF&title_color=F85D7F&icon_color=F8D866&text_color=E6EDF3
+  CARD_THEME_LIGHT: bg_color=FFFFFF&border_color=7F3FBF&title_color=C2255C&icon_color=B7791F&text_color=1F2328
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      # fail_on_error: a rate-limited run fails instead of committing a "Something went wrong"
+      # card, so the previous card stays in place.
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ env.USERNAME }}&show_icons=true&include_all_commits=true&rank_icon=github&${{ env.CARD_THEME }}
+          path: assets/cards/stats.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          fail_on_error: true
+
+      # The card can only count public commits (all years) or one year of commits, so the
+      # all-time public + private total is computed separately and written into the card.
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ env.USERNAME }}&show_icons=true&include_all_commits=true&rank_icon=github&${{ env.CARD_THEME_LIGHT }}
+          path: assets/cards/stats-light.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          fail_on_error: true
+
+      - name: All-time commit total
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 .github/scripts/total_commits.py "$USERNAME" assets/cards/stats.svg assets/cards/stats-light.svg
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ env.USERNAME }}&layout=compact&langs_count=6&card_width=320&hide=html,css,scss,jupyter%20notebook,mako,powershell,dockerfile,makefile,swig,rich%20text%20format&${{ env.CARD_THEME }}
+          path: assets/cards/top-langs.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ env.USERNAME }}&layout=compact&langs_count=6&card_width=320&hide=html,css,scss,jupyter%20notebook,mako,powershell,dockerfile,makefile,swig,rich%20text%20format&${{ env.CARD_THEME_LIGHT }}
+          path: assets/cards/top-langs-light.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          fail_on_error: true
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ env.USERNAME }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#7F3FBF
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#F8D866&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
+
+      - name: Featured project badges
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 .github/scripts/project_badges.py assets/badges
+
+      - name: Latest blog posts
+        run: python3 .github/scripts/latest_posts.py README.md 5
+
+      - name: Quote of the day
+        run: python3 .github/scripts/daily_quote.py README.md
+
+      - name: Commit changes
+        run: |
+          mkdir -p assets/snake
+          cp dist/*.svg assets/snake/
+          git add assets README.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore: refresh profile cards"
+          git push

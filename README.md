@@ -1,231 +1,142 @@
-<!-- Intro  -->
+<!-- Intro -->
 <h2 align="center">
-  <samp>&gt; Hey There!, I am 
-    <b><a target="_blank" href="https://www.linkedin.com/in/jasur-yusupov//">Jasur Yusupov</a></b> 
-  </samp>
+  <samp>&gt; Hey there! I'm <b><a href="https://www.linkedin.com/in/jasur-yusupov/">Jasur Yusupov</a></b></samp>
 </h2>
+<p align="center">
+  <samp>Software Engineer · Tashkent, Uzbekistan · <a href="https://jzr.uz">jzr.uz</a></samp>
+</p>
 
-I am a Software Engineer from Tashkent, Uzbekistan, with 5+ years of experience building complex web applications that solve real-world problems and scale efficiently.
+I'm a backend-focused software engineer with 6+ years of experience building web services, data
+pipelines and Telegram bots that solve real problems and scale. Lately I also build developer tools
+for AI agents: CLIs, agent skills and MCP servers.
 
-- 🎓 Education: INHA University in Tashkent (2019–2023)
-- 💼 Currently: Software Engineer at [Asakabank](https://asakabank.uz), contributing to risk assessment systems
-- 🛠️ Previously:
-  - [Tahrirchi](https://tahrirchi.uz) – developed its backend services and a Telegram bot for a growing startup
-  - [Exadel](https://exadel.com) – worked on diverse web applications for global clients
-- 🌱 Currently I'm learning:
+- 💼 **Now:** Software Engineer at [Asakabank](https://asakabank.uz), building the bank's risk
+  platform: NPL (non-performing loan) management, credit monitoring, and a shared authentication
+  library used across internal services
+- 🛠️ **Before:**
+  - [Tahrirchi](https://tahrirchi.uz): built backend services in Python and Go, and a Telegram bot, for a growing startup
+  - [Exadel](https://exadel.com): worked on web applications for global clients
+- 🎓 **Education:** INHA University in Tashkent (2019–2023)
+- 🌱 **Exploring:** AI agents, Model Context Protocol, LLM-powered developer tooling
 
-  ![ELK Stack](https://img.shields.io/badge/ELK_Stack-18bcb1?style=for-the-badge&logo=elasticsearch)
-  ![GraphQL](https://img.shields.io/badge/GraphQl-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-  
+## 🚀 Featured projects
 
-## Tech Stack
+| Project | &nbsp;&nbsp;&nbsp;&nbsp;Version&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;Stars&nbsp;&nbsp;&nbsp;&nbsp; | What it does |
+|---|:---:|:---:|---|
+| [**cheapgen**](https://github.com/jzr-supove/cheapgen) | <a href="https://www.npmjs.com/package/cheapgen"><img src="assets/badges/cheapgen-version.svg" alt="npm version" /></a> | <a href="https://github.com/jzr-supove/cheapgen/stargazers"><img src="assets/badges/cheapgen-stars.svg" alt="Stars" /></a> | CLI that routes each AI image or video generation to the cheapest connected provider. |
+| [**jzr-tools**](https://github.com/jzr-supove/jzr-tools) | <a href="https://pypi.org/project/jzr-tools/"><img src="assets/badges/jzr-tools-version.svg" alt="pypi version" /></a> | <a href="https://github.com/jzr-supove/jzr-tools/stargazers"><img src="assets/badges/jzr-tools-stars.svg" alt="Stars" /></a> | Everyday file and machine jobs from one command: download, convert and compress media, work with PDFs and data files, free busy ports. Ships agent skills and an MCP server. |
+| [**aiogramx**](https://github.com/jzr-supove/aiogramx) | <a href="https://pypi.org/project/aiogramx/"><img src="assets/badges/aiogramx-version.svg" alt="pypi version" /></a> | <a href="https://github.com/jzr-supove/aiogramx/stargazers"><img src="assets/badges/aiogramx-stars.svg" alt="Stars" /></a> | Ready-made helper widgets for Aiogram Telegram bots. |
+| [**FlipCache**](https://github.com/jzr-supove/FlipCache) | <a href="https://pypi.org/project/flipcache/"><img src="assets/badges/FlipCache-version.svg" alt="pypi version" /></a> | <a href="https://github.com/jzr-supove/FlipCache/stargazers"><img src="assets/badges/FlipCache-stars.svg" alt="Stars" /></a> | Redis-backed hybrid caching for fast Python data access. |
 
-### Languages
+## 📝 Latest writing
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Golang](https://img.shields.io/badge/Golang-00aed9?style=for-the-badge&logo=go&labelColor=00aed9&logoColor=white)
-![Typescript](https://img.shields.io/badge/Typescript-007acc?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://custom-icon-badges.demolab.com/badge/C++-9C033A.svg?style=for-the-badge&logo=cpp2&logoColor=white)
-![C](https://custom-icon-badges.demolab.com/badge/C-03599C.svg?style=for-the-badge&logo=c-in-hexagon&logoColor=white)
-![Java](https://custom-icon-badges.demolab.com/badge/Java-e77000.svg?style=for-the-badge&logo=java&logoColor=white)
-![SQL](https://custom-icon-badges.demolab.com/badge/SQL-333333.svg?style=for-the-badge&logo=database&logoColor=white)
-![JSON](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)
-![Latex](https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=LaTeX&logoColor=white)
+<!-- BLOG:START (rewritten daily by .github/scripts/latest_posts.py) -->
+- [**Claude Desktop on Fedora: Installing the Official Linux Beta**](https://jzr.uz/blog/claude-desktop-fedora-linux) <sub>Linux · Dec 2, 2026</sub>
+- [**The Wi-Fi Driver I Didn't Need: Fixing RTL8822BU and Upgrading Fedora 42 to 45**](https://jzr.uz/blog/fedora-rtl8822bu-wifi-in-kernel-driver) <sub>Linux · Dec 1, 2026</sub>
+- [**Redis AOF, maxmemory, and the Isolation Trap**](https://jzr.uz/blog/redis-aof-maxmemory-and-the-isolation-trap) <sub>DevOps · Sep 17, 2026</sub>
+- [**Caddy vs Nginx + Certbot in 2026: Should You Switch?**](https://jzr.uz/blog/caddy-vs-nginx-certbot) <sub>DevOps · Sep 14, 2026</sub>
+- [**How I Restored My Entire PostgreSQL Database After Reinstalling Windows**](https://jzr.uz/blog/windows-docker-restore-postgres) <sub>DevOps · Aug 25, 2025</sub>
+<!-- BLOG:END -->
 
+<sub>More on <a href="https://jzr.uz/blog">jzr.uz/blog</a> →</sub>
 
-### Frameworks and Packages
+## 🧰 Tech stack
 
-![FastAPI](https://img.shields.io/badge/FastAPI-069387?style=for-the-badge&logo=fastapi&logoColor=white)
-![Aiogram](https://img.shields.io/badge/Aiogram-009cfb?style=for-the-badge&logo=telegram&logoColor=white)
-![Django](https://img.shields.io/badge/Django-103e2e?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/DRF-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-347a8c?style=for-the-badge&logo=flask&logoColor=white)
-![Gin](https://custom-icon-badges.demolab.com/badge/Gin-0090d1?style=for-the-badge&logo=gin&labelColor=00405d)
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,go,ts,js,c,cpp,java,bash" alt="Python, Go, TypeScript, JavaScript, C, C++, Java, Bash" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs" alt="Django, FastAPI, Flask, Node.js" /><img src="assets/icons/aiogram.png" alt="Aiogram" height="48" /><br /><img src="https://img.shields.io/badge/Gin-30363D?style=for-the-badge&logo=gin&logoColor=FFFFFF" alt="Gin" /> <img src="https://img.shields.io/badge/Celery-30363D?style=for-the-badge&logo=celery&logoColor=A9CC54" alt="Celery" /> <img src="https://img.shields.io/badge/Pydantic-30363D?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" /> <img src="https://img.shields.io/badge/SQLAlchemy-30363D?style=for-the-badge&logo=sqlalchemy&logoColor=FF6B4A" alt="SQLAlchemy" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" alt="React, Next.js, Vite, Tailwind CSS" /><img src="assets/icons/remotion.png" alt="Remotion" height="48" /><img src="assets/icons/hyperframes.png" alt="HyperFrames" height="48" /></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,sqlite,rabbitmq,elasticsearch" alt="PostgreSQL, Redis, MongoDB, SQLite, RabbitMQ, Elasticsearch" /><br /><img src="https://img.shields.io/badge/Pandas-30363D?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas" /> <img src="https://img.shields.io/badge/Airflow-30363D?style=for-the-badge&logo=apacheairflow&logoColor=4FB3FF" alt="Airflow" /> <img src="https://img.shields.io/badge/Superset-30363D?style=for-the-badge&logo=apachesuperset&logoColor=20A6C9" alt="Superset" /> <img src="https://img.shields.io/badge/ClickHouse-30363D?style=for-the-badge&logo=clickhouse&logoColor=FFCC01" alt="ClickHouse" /></td>
+  </tr>
+  <tr>
+    <td><b>DevOps &amp; tooling</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,githubactions,gitlab,cloudflare" alt="Docker, Nginx, Linux, Git, GitHub Actions, GitLab, Cloudflare" /><br /><img src="https://img.shields.io/badge/Pytest-30363D?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="Pytest" /> <img src="https://img.shields.io/badge/Playwright-30363D?style=for-the-badge" alt="Playwright" /> <img src="https://img.shields.io/badge/Ruff-30363D?style=for-the-badge&logo=ruff&logoColor=D7FF64" alt="Ruff" /> <img src="https://img.shields.io/badge/uv-30363D?style=for-the-badge&logo=uv&logoColor=DE5FE9" alt="uv" /> <img src="https://img.shields.io/badge/LaTeX-30363D?style=for-the-badge&logo=latex&logoColor=FFFFFF" alt="LaTeX" /></td>
+  </tr>
+  <tr>
+    <td><b>AI</b></td>
+    <td><img src="assets/icons/ai.png" alt="Claude, OpenAI / Codex, MCP, Hermes Agent" height="48" /></td>
+  </tr>
+</table>
 
-![Celery](https://img.shields.io/badge/Celery-a9cc54.svg?style=for-the-badge&logo=celery)
-![NumPy](https://img.shields.io/badge/Numpy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![PyTest](https://img.shields.io/badge/Pytest-0A9EDC.svg?style=for-the-badge&logo=pytest&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-e72564?style=for-the-badge&logo=pydantic&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-cb1f05?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![AsyncPG](https://img.shields.io/badge/AsyncPG-4d3592?style=for-the-badge&logo=asyncpg&logoColor=white)
-![AsyncIO](https://img.shields.io/badge/AsyncIO-377dff?style=for-the-badge&logo=asyncio&logoColor=white)
-![AioHttp](https://img.shields.io/badge/AioHttp-377dff?style=for-the-badge&logo=async&logoColor=white)
+## 📊 GitHub stats
 
-![Angular](https://img.shields.io/badge/Angular-de002d?style=for-the-badge&logo=angular&logoColor=de002d&labelColor=white)
-![React](https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=61dafb)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+<!-- Cards are rendered daily by .github/workflows/profile-cards.yml -->
+<p align="center">
+  <img src="assets/cards/stats.svg#gh-dark-mode-only" alt="GitHub stats" width="54.5%" />
+  <img src="assets/cards/stats-light.svg#gh-light-mode-only" alt="GitHub stats" width="54.5%" />
+  <img src="assets/cards/top-langs.svg#gh-dark-mode-only" alt="Most used languages" width="44%" />
+  <img src="assets/cards/top-langs-light.svg#gh-light-mode-only" alt="Most used languages" width="44%" />
+</p>
 
-<!-- ![PyTelegramBotAPI](https://img.shields.io/badge/PyTelegramBotAPI-417fb0?style=for-the-badge&logo=telegram&logoColor=white) -->
-
-### Databases & Storage
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-c32f2d?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-001e2b?style=for-the-badge&logo=mongodb)
-![SQLite](https://img.shields.io/badge/SQLite-b7cdf4?style=for-the-badge&logo=sqlite&logoColor=black)
-![RabbitMQ](https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-### DevOps tools
-![Docker](https://img.shields.io/badge/Docker-1d63ed?style=for-the-badge&logo=docker&logoColor=white)
-![gRPC](https://custom-icon-badges.demolab.com/badge/gRPC-2da6b0?style=for-the-badge&logo=grpc&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-20201e?style=for-the-badge&logo=nginx&logoColor=0e9748)
-![Git](https://img.shields.io/badge/Git-f05030?style=for-the-badge&logo=git&logoColor=white)
-![Github Actions](https://img.shields.io/badge/Github_Actions-1b61d1?style=for-the-badge&logo=github%20actions&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-283037?style=for-the-badge&logo=gnu-bash)
-<details>
-  <summary><h3>Others</h3></summary>
-  
-  ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-  ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
-  ![NPM](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-  ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-  ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
-  ![PyPI](https://img.shields.io/badge/pypi-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
-  ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=Selenium&logoColor=white)
-  ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white)
-  ![Npp](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=black)
-  ![PyCharm](https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white)
-  ![VIM](https://img.shields.io/badge/VIM-%2311AB00.svg?&style=for-the-badge&logo=vim&logoColor=white)
-  ![VSCODE](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-  ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)
-  ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-  ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-  ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-  ![Edge](https://img.shields.io/badge/Edge-0078D7?style=for-the-badge&logo=Microsoft-edge&logoColor=white)
-  ![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
-  
-</details>
-
-### StackOverflow & LeetCode
-
-<div align="center">
-    <table>
-        <tr>
-            <td style="border: 1px solid transparent;"><a href="https://stackoverflow.com/users/8323650/goodeejay" target="_blank">
-                <img src="https://github-readme-stackoverflow.vercel.app/?userID=8323650&theme=dark" alt="GooDeeJAY StackOverflow"/> 
-            </a></td>
-            <!-- <td style="border: 1px solid transparent;"><a href="https://leetcode.com/GooDeeJAY/" target="_blank">
-                <img src="https://leetcode-stats-six.vercel.app/?username=goodeejay&theme=dark" alt="Jasur's LeetCode stats"/>
-            </a></td>
-            -->
-            <td style="border: 1px solid transparent;"><a href="https://leetcode.com/GooDeeJAY/" target="_blank">
-                <img src="https://leetcode-stats.vercel.app/api?username=GooDeeJAY&theme=Dark" alt="Jasur's LeetCode stats"/>
-            </a></td>
-        </tr>
-    </table>
-</div>
-
-### Github Statistics
-
-<p align="center"> 
-  <a href="https://github.com/jzr-supove">
-    <img alt="Jasur Yusupov's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=jzr-supove&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="54%"/>
-  </a>
-  <a href="https://github.com/jzr-supove">
-    <img alt="Jasur Yusupov's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=jzr-supove&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="44%"/>
-  </a>
+<p align="center">
+  <img src="assets/snake/github-snake-dark.svg#gh-dark-mode-only" alt="Contribution graph eaten by a snake" />
+  <img src="assets/snake/github-snake.svg#gh-light-mode-only" alt="Contribution graph eaten by a snake" />
 </p>
 
 <details>
-  <summary><h6>More stats</h6></summary>
-
-<!-- Trophies -->
-<a href="https://github.com/jzr-supove">
-  <img src="https://github-profile-trophy.vercel.app/?username=jzr-supove&theme=dracula&column=-1&margin-w=15&margin-h=15&no-bg=true" alt="github-profile-trophies"/>
-</a>
-<br/><br/>
-
-<!-- Streaks -->
-<p align="center">
-  <a href="https://github.com/jzr-supove">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=jzr-supove&theme=radical&border=7F3FBF&background=0D1117" alt="Jasur's GitHub streak" height="192px" width="49.5%" />
-  </a>
-</p>
-
-<!-- Summary -->
-<p align="center">
-  <a href="https://github.com/goodeejay">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jzr-supove&theme=radical" alt="Jasur's GitHub Contribution" width="80%"/>
-  </a>
-</p>
-
-![Jasur Yusupov's Graph](https://github-readme-activity-graph.vercel.app/graph?username=jzr-supove&custom_title=Jasur%20Yusupov's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
-
+  <summary><b>More stats</b></summary>
+  <br />
+  <p align="center">
+    <a href="https://github.com/jzr-supove#gh-dark-mode-only"><img src="https://streak-stats.demolab.com/?user=jzr-supove&theme=radical&border=7F3FBF&background=0D1117" alt="GitHub streak" width="60%" /></a>
+    <a href="https://github.com/jzr-supove#gh-light-mode-only"><img src="https://streak-stats.demolab.com/?user=jzr-supove&theme=default&border=7F3FBF" alt="GitHub streak" width="60%" /></a>
+  </p>
 </details>
 
-<!-- Spotify -->
-<details> 
-  <summary><h3>🎧 Spotify </h3></summary>
-  <div align="center">
-    <a href="https://open.spotify.com/playlist/5E8N3x25YNEVa1Fhe2mOYx?si=720ea2b50742498a" target="_blank"> 
-      <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=ye6xvindl58uxcikrnmttlowg&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true" alt="spotify-github-profile"/>
+## 🧩 Stack Overflow & LeetCode
+
+<p align="center">
+  <a href="https://stackoverflow.com/users/8323650/goodeejay#gh-dark-mode-only"><img src="https://github-readme-stackoverflow.vercel.app/?userID=8323650&theme=dark" alt="Stack Overflow profile" height="240" /></a>
+  <a href="https://stackoverflow.com/users/8323650/goodeejay#gh-light-mode-only"><img src="https://github-readme-stackoverflow.vercel.app/?userID=8323650&theme=light" alt="Stack Overflow profile" height="240" /></a>
+  <a href="https://leetcode.com/GooDeeJAY/#gh-dark-mode-only"><img src="https://leetcard.jacoblin.cool/GooDeeJAY?theme=dark&font=Ubuntu&ext=heatmap" alt="LeetCode stats" height="240" /></a>
+  <a href="https://leetcode.com/GooDeeJAY/#gh-light-mode-only"><img src="https://leetcard.jacoblin.cool/GooDeeJAY?theme=light&font=Ubuntu&ext=heatmap" alt="LeetCode stats" height="240" /></a>
+</p>
+
+<details>
+  <summary><b>🎧 Spotify</b></summary>
+  <p align="center">
+    <a href="https://open.spotify.com/playlist/5E8N3x25YNEVa1Fhe2mOYx">
+      <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=ye6xvindl58uxcikrnmttlowg&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true" alt="Currently playing on Spotify" />
     </a>
-  </div>
+  </p>
 </details>
 
-<details> 
-  <summary><h3>✍️ Random Dev Quote </h3></summary>
-  <div align="center">
-    <a href="https://github.com/jzr-supove/"> 
-      <img src="https://quotes-github-readme.vercel.app/api?theme=catppuccin_mocha&type=horizontal&border=false" alt="random-dev-quote"/>
-    </a>
-  </div>
-</details>
-
-### Socials
-<p align="center">
-  <a href="https://zebrain.uz" target="blank">
-    <img src="https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=medium&logoColor=white" alt="website" />
-  </a>
-  <a href="https://linkedin.com/in/jasur-yusupov" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
-  </a>
-  <a href="https://instagram.com/jzr_yusupov" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-fe4164?style=for-the-badge&logo=instagram&logoColor=white" alt="alsiam" />
-  </a> 
-  <a href="https://twitter.com/goodeejay" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>  
-  <a href="https://www.facebook.com/YusupovJasur" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-20BEFF?&style=for-the-badge&logo=facebook&logoColor=white" alt="alsiam"  />
-  </a>
-  <a href="https://t.me/GooDeeJAY" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://steamcommunity.com/id/goodeejay/" target="_blank">
-    <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="steam"/>
-  </a>
-  <a href="https://discordapp.com/users/442621171838615553" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="discord"/>
-  </a>
-  <a href="https://www.youtube.com/@jasuryusupov" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="youtube"/>
-  </a>
-  <a href="https://stackoverflow.com/users/8323650/goodeejay" target="_blank">
-    <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="stackoverflow" />
-  </a>
-  <a href="https://leetcode.com/GooDeeJAY" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-yellow?style=for-the-badge&logo=leetcode&logoColor=white" alt="leetcode" />
-  </a>
-  <a href="https://www.sololearn.com/en/profile/4225353" target="_blank">
-    <img src="https://img.shields.io/badge/-Sololearn-3a464b?style=for-the-badge&logo=Sololearn&logoColor=white" alt="sololearn" />
-  </a>
-  <a href="https://www.reddit.com/user/GooDeeJAY/" target="_blank">
-    <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="reddit"/>
-  </a>
-</p>
 <br />
 
-<!-- Visitors and Hits -->
+<!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
+<p align="center"><samp>"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."<br />— Martin Fowler</samp></p>
+<!-- QUOTE:END -->
+
+## 🌐 Find me online
+
+<p align="center">
+  <a href="https://jzr.uz"><img src="https://img.shields.io/badge/Website-7F3FBF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/jasur-yusupov/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/GooDeeJAY"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://x.com/goodeejay"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/jzr_yusupov"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@jasuryusupov"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
+<p align="center">
+  <a href="https://stackoverflow.com/users/8323650/goodeejay"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://leetcode.com/GooDeeJAY"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://discordapp.com/users/442621171838615553"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://steamcommunity.com/id/goodeejay/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
+  <a href="https://www.reddit.com/user/GooDeeJAY/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
+</p>
+
+<!-- Counters keep the old "goodeejay" key so existing counts are preserved -->
 <div align="right">
-  <a href="https://github.com/jzr-supove/" target="_blank">
-    <img src="https://hits.dwyl.com/goodeejay/goodeejay.svg?style=flat-square" alt="hits"/>
-  </a>
-  <a href="https://github.com/jzr-supove/" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=goodeejay&style=flat-square" alt="views"/>
-  </a>
+  <img src="https://hits.dwyl.com/goodeejay/goodeejay.svg?style=flat-square" alt="Hits" />
+  <img src="https://komarev.com/ghpvc/?username=goodeejay&style=flat-square" alt="Profile views" />
 </div>
