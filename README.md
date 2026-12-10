@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."<br />— Martin Fowler</samp></p>
+<p align="center"><samp>"Make it work, make it right, make it fast."<br />— Kent Beck</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
