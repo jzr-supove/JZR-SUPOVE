@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Make it work, make it right, make it fast."<br />— Kent Beck</samp></p>
+<p align="center"><samp>"There are only two hard things in Computer Science: cache invalidation and naming things."<br />— Phil Karlton</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
