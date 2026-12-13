@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it."<br />— Brian Kernighan</samp></p>
+<p align="center"><samp>"Controlling complexity is the essence of computer programming."<br />— Brian Kernighan</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
