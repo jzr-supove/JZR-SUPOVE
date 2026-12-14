@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Controlling complexity is the essence of computer programming."<br />— Brian Kernighan</samp></p>
+<p align="center"><samp>"Simple things should be simple, complex things should be possible."<br />— Alan Kay</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
