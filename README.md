@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Simple things should be simple, complex things should be possible."<br />— Alan Kay</samp></p>
+<p align="center"><samp>"The best way to predict the future is to invent it."<br />— Alan Kay</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
