@@ -31,11 +31,11 @@ for AI agents: CLIs, agent skills and MCP servers.
 ## 📝 Latest writing
 
 <!-- BLOG:START (rewritten daily by .github/scripts/latest_posts.py) -->
+- [**ComfyUI on Fedora: Running the Comfy Desktop AppImage**](https://jzr.uz/blog/comfyui-desktop-fedora) <sub>Linux · Dec 17, 2026</sub>
 - [**Claude Desktop on Fedora: Installing the Official Linux Beta**](https://jzr.uz/blog/claude-desktop-fedora-linux) <sub>Linux · Dec 2, 2026</sub>
 - [**The Wi-Fi Driver I Didn't Need: Fixing RTL8822BU and Upgrading Fedora 42 to 45**](https://jzr.uz/blog/fedora-rtl8822bu-wifi-in-kernel-driver) <sub>Linux · Dec 1, 2026</sub>
 - [**Redis AOF, maxmemory, and the Isolation Trap**](https://jzr.uz/blog/redis-aof-maxmemory-and-the-isolation-trap) <sub>DevOps · Sep 17, 2026</sub>
 - [**Caddy vs Nginx + Certbot in 2026: Should You Switch?**](https://jzr.uz/blog/caddy-vs-nginx-certbot) <sub>DevOps · Sep 14, 2026</sub>
-- [**How I Restored My Entire PostgreSQL Database After Reinstalling Windows**](https://jzr.uz/blog/windows-docker-restore-postgres) <sub>DevOps · Aug 25, 2025</sub>
 <!-- BLOG:END -->
 
 <sub>More on <a href="https://jzr.uz/blog">jzr.uz/blog</a> →</sub>
@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Adding manpower to a late software project makes it later."<br />— Fred Brooks</samp></p>
+<p align="center"><samp>"Code is like humor. When you have to explain it, it&#x27;s bad."<br />— Cory House</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
