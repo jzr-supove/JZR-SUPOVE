@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Code is like humor. When you have to explain it, it&#x27;s bad."<br />— Cory House</samp></p>
+<p align="center"><samp>"Deleted code is debugged code."<br />— Jeff Sickel</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
