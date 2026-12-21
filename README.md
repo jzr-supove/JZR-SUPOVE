@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."<br />— Antoine de Saint-Exupéry</samp></p>
+<p align="center"><samp>"Beautiful is better than ugly. Explicit is better than implicit."<br />— Tim Peters, The Zen of Python</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
