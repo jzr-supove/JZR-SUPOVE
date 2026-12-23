@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Errors should never pass silently. Unless explicitly silenced."<br />— Tim Peters, The Zen of Python</samp></p>
+<p align="center"><samp>"Readability counts."<br />— Tim Peters, The Zen of Python</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
