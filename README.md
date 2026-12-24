@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Readability counts."<br />— Tim Peters, The Zen of Python</samp></p>
+<p align="center"><samp>"Measuring programming progress by lines of code is like measuring aircraft building progress by weight."<br />— Bill Gates</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
