@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"A little copying is better than a little dependency."<br />— Rob Pike</samp></p>
+<p align="center"><samp>"Don&#x27;t communicate by sharing memory; share memory by communicating."<br />— Rob Pike</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
