@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Simplicity is prerequisite for reliability."<br />— Edsger W. Dijkstra</samp></p>
+<p align="center"><samp>"Testing shows the presence, not the absence of bugs."<br />— Edsger W. Dijkstra</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
