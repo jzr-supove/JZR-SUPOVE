@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Premature optimization is the root of all evil."<br />— Donald Knuth</samp></p>
+<p align="center"><samp>"Talk is cheap. Show me the code."<br />— Linus Torvalds</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
