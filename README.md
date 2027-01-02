@@ -114,7 +114,7 @@ for AI agents: CLIs, agent skills and MCP servers.
 <br />
 
 <!-- QUOTE:START (rewritten daily by .github/scripts/daily_quote.py) -->
-<p align="center"><samp>"Bad programmers worry about the code. Good programmers worry about data structures and their relationships."<br />— Linus Torvalds</samp></p>
+<p align="center"><samp>"Programs must be written for people to read, and only incidentally for machines to execute."<br />— Harold Abelson</samp></p>
 <!-- QUOTE:END -->
 
 ## 🌐 Find me online
